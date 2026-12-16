@@ -1,0 +1,12 @@
+# XcodeGen 现场生成，不入库
+*.xcodeproj
+QuizShell.xcodeproj
+# 构建产物
+build/
+build-signed/
+signed/
+Payload/
+*.ipa
+*.xcarchive
+DerivedData/
+.DS_Store
