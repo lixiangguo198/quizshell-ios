@@ -41,6 +41,8 @@ git push -u origin main
 
 推上去后自动触发，或者去仓库的 **Actions → Build iOS → Run workflow**。
 
+> runner 用的是 `macos-15-intel`。2026 年 11 月起 GitHub 的 macOS 14 镜像已下线，而 arm64 池（`macos-latest`）长期排队甚至 15 分钟拿不到机器就取消；Intel 池实测秒分配。
+
 跑完（约 3~5 分钟）在本次运行的页面最下方 **Artifacts** 里下载 `QuizShell-unsigned-ipa`，解压得到 `QuizShell-unsigned.ipa`。
 
 ### 3. 自己的电脑上签名并安装
